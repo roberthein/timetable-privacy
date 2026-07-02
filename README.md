@@ -24,6 +24,15 @@ Tapping the Spotify button opens the artist page in the Spotify app or on the Sp
 
 If this policy changes, the updated version will be published on this page.
 
+## Support
+
+Found a problem or have a question about the app? Open an issue on this repository:
+https://github.com/roberthein/timetable-privacy/issues
+
+You can also reach the developer via GitHub: https://github.com/roberthein
+
+Note that Timetable is an independent fan project and is not affiliated with Down The Rabbit Hole. For questions about the festival itself, tickets or the official lineup, use the official festival channels.
+
 ## Contact
 
 For questions about this policy, contact the developer via GitHub: https://github.com/roberthein
